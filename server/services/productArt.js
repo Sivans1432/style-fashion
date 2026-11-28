@@ -123,7 +123,6 @@ function renderGarmentSvg({ title, subtitle, type, primary, accent, bg1, bg2, vi
 }
 
 function ensureProductImages(outDir, products) {
-  fs.mkdirSync(outDir, { recursive: true });
   const views = [
     { key: "front", label: "STUDIO LOOKBOOK" },
     { key: "detail", label: "FABRIC & DETAIL" },
@@ -137,24 +136,33 @@ function ensureProductImages(outDir, products) {
   ];
 
   const result = new Map();
+  let dirReady = false;
   products.forEach((p, idx) => {
     const [bg1, bg2] = palettes[idx % palettes.length];
     const urls = views.map((v) => {
       const fileName = `${p.slug}-${v.key}.svg`;
       const fullPath = path.join(outDir, fileName);
       if (!fs.existsSync(fullPath)) {
-        const svg = renderGarmentSvg({
-          title: p.name,
-          subtitle: `${p.fabric} · ${p.style}`,
-          type: p.artType,
-          primary: p.artColor,
-          accent: p.artAccent || "#d4af37",
-          bg1,
-          bg2,
-          viewLabel: v.label,
-          badge: p.badge || "ATELIER",
-        });
-        fs.writeFileSync(fullPath, svg, "utf8");
+        try {
+          if (!dirReady) {
+            fs.mkdirSync(outDir, { recursive: true });
+            dirReady = true;
+          }
+          const svg = renderGarmentSvg({
+            title: p.name,
+            subtitle: `${p.fabric} · ${p.style}`,
+            type: p.artType,
+            primary: p.artColor,
+            accent: p.artAccent || "#d4af37",
+            bg1,
+            bg2,
+            viewLabel: v.label,
+            badge: p.badge || "ATELIER",
+          });
+          fs.writeFileSync(fullPath, svg, "utf8");
+        } catch {
+          // Read-only filesystem (e.g. Vercel serverless) — SVG files should already be committed in public/assets/products
+        }
       }
       return `/assets/products/${fileName}`;
     });

@@ -8,8 +8,33 @@ const payconfirm = require("../services/payconfirmClient");
 const gateway = require("../services/paymentGateway");
 const { verifyUpiDetails } = require("../services/upiDirectory");
 
+const { timingSafeEq } = require("../utils/crypto");
+
 async function handlePaymentRoutes(req, res, pathname) {
   const method = req.method;
+
+  // Direct /api/sms endpoint for cloud deployments (Render/Vercel/VPS)
+  if (method === "POST" && pathname === "/api/sms") {
+    if (!timingSafeEq(req.headers["x-watcher-secret"] || "", config.payconfirm.watcherSecret)) {
+      throw fail(401, "Unauthorized watcher secret.");
+    }
+    const body = await readJsonBody(req);
+    const result = await payconfirm.handleDirectSms(body.sms, body.source === "notification" ? "notification" : "sms");
+    if (result.paymentId) {
+      const payment = db.prepare("SELECT * FROM payments WHERE gateway_payment_id = ?").get(result.paymentId);
+      if (payment && payment.status !== "paid") {
+        gateway.markOrderPaid({
+          payment,
+          utr: result.utr || null,
+          gatewayTxnId: result.paymentId,
+          rawResponse: result,
+          verifiedByGateway: true,
+        });
+      }
+    }
+    sendJson(res, 200, result);
+    return true;
+  }
 
   // Signed Webhook from D:\payment code (PayConfirm)
   if (method === "POST" && pathname === "/api/payments/payconfirm-webhook") {

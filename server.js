@@ -47,17 +47,19 @@ async function routeRequest(req, res) {
   sendJson(res, 404, { error: "Not found" });
 }
 
-function createAppServer() {
-  return http.createServer((req, res) => {
-    routeRequest(req, res).catch((err) => {
-      if (err instanceof HttpError) {
-        sendJson(res, err.status, { error: err.message, ...(err.details ? { details: err.details } : {}) });
-      } else {
-        console.error("[Server Error]", err);
-        sendJson(res, 500, { error: "Internal server error" });
-      }
-    });
+function handleHttpRequest(req, res) {
+  routeRequest(req, res).catch((err) => {
+    if (err instanceof HttpError) {
+      sendJson(res, err.status, { error: err.message, ...(err.details ? { details: err.details } : {}) });
+    } else {
+      console.error("[Server Error]", err);
+      sendJson(res, 500, { error: "Internal server error" });
+    }
   });
+}
+
+function createAppServer() {
+  return http.createServer(handleHttpRequest);
 }
 
 async function startServer() {
@@ -90,4 +92,4 @@ if (require.main === module) {
   startServer();
 }
 
-module.exports = { createAppServer, startServer };
+module.exports = { createAppServer, startServer, handleHttpRequest };
