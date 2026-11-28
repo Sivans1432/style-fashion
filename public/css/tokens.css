@@ -1,0 +1,52 @@
+:root {
+  /* Luxury Editorial Palette */
+  --bg-ivory: #faf7f2;
+  --bg-cream: #f2ece2;
+  --bg-card: #ffffff;
+  --bg-obsidian: #0d0d11;
+  --bg-charcoal: #17171f;
+  --bg-glass: rgba(18, 18, 25, 0.72);
+  --bg-glass-light: rgba(255, 255, 255, 0.86);
+
+  --ink-primary: #141318;
+  --ink-secondary: #534f49;
+  --ink-muted: #847e75;
+  --ink-light: #f6f2eb;
+  --ink-light-muted: #b8b0a4;
+
+  --gold: #c6a15b;
+  --gold-bright: #dfc080;
+  --gold-deep: #9e7a37;
+  --gold-soft: rgba(198, 161, 91, 0.14);
+
+  --border-subtle: rgba(20, 19, 24, 0.1);
+  --border-gold: rgba(198, 161, 91, 0.38);
+  --border-dark: rgba(255, 255, 255, 0.12);
+
+  --success: #137a58;
+  --success-bg: rgba(19, 122, 88, 0.12);
+  --warning: #b77014;
+  --warning-bg: rgba(183, 112, 20, 0.12);
+  --danger: #b73535;
+  --danger-bg: rgba(183, 53, 53, 0.12);
+  --info: #285d9c;
+  --info-bg: rgba(40, 93, 156, 0.12);
+
+  /* Typography */
+  --font-display: "Cormorant Garamond", Georgia, "Times New Roman", serif;
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+
+  /* Spacing & Radii */
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+
+  --shadow-sm: 0 4px 16px rgba(15, 14, 18, 0.05);
+  --shadow-md: 0 12px 36px rgba(15, 14, 18, 0.09);
+  --shadow-lg: 0 24px 60px rgba(10, 10, 14, 0.18);
+  --shadow-gold: 0 10px 30px rgba(198, 161, 91, 0.25);
+
+  --ease-luxury: cubic-bezier(0.22, 1, 0.36, 1);
+}

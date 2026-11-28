@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 660" width="550" height="660">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1715"/>
+      <stop offset="100%" stop-color="#2b231e"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#e6dfd3"/>
+      <stop offset="100%" stop-color="#aea79b"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#b89652" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#b89652" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="550" height="660" fill="url(#bg)"/>
+  <circle cx="275" cy="285" r="240" fill="url(#glow)"/>
+  <rect x="22" y="22" width="506" height="616" rx="18" fill="none" stroke="#b89652" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="44" y="58" fill="#b89652" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5">MAISON VÉRA</text>
+  <text x="506" y="58" text-anchor="end" fill="#e8e2d8" opacity="0.65" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.5">EDITORIAL FIT</text>
+  <rect x="75" y="85" width="400" height="385" rx="24" fill="#2a2624" stroke="#b89652" stroke-opacity="0.35"/>
+         <g transform="translate(25,18) scale(0.92)">
+        <path d="M185 110 L235 90 L255 115 L295 115 L315 90 L365 110 L435 190 L385 225 L360 175 L360 445 L190 445 L190 175 L165 225 L115 190 Z" fill="url(#g1)" stroke="#d1d1d1" stroke-width="2.5"/>
+        <path d="M235 90 L275 145 L315 90 L295 115 L255 115 Z" fill="#ffffff" stroke="#d1d1d1" stroke-width="2"/>
+        <line x1="275" y1="145" x2="275" y2="445" stroke="#d1d1d1" stroke-width="2" stroke-dasharray="2 0"/>
+        <circle cx="275" cy="185" r="4" fill="#b89652"/>
+        <circle cx="275" cy="235" r="4" fill="#b89652"/>
+        <circle cx="275" cy="285" r="4" fill="#b89652"/>
+        <circle cx="275" cy="335" r="4" fill="#b89652"/>
+        <circle cx="275" cy="385" r="4" fill="#b89652"/>
+        <rect x="298" y="185" width="42" height="48" rx="4" fill="#ffffff" fill-opacity="0.35" stroke="#d1d1d1" stroke-width="1.5"/></g>
+         <rect x="115" y="425" width="320" height="34" rx="17" fill="#0d0d11" fill-opacity="0.72" stroke="#b89652" stroke-opacity="0.4"/>
+         <text x="275" y="447" text-anchor="middle" fill="#f7f4ef" font-family="system-ui, sans-serif" font-size="12" letter-spacing="2.5">TAILORED PROPORTION · STUDIO FIT</text>
+  <line x1="44" y1="538" x2="506" y2="538" stroke="#b89652" stroke-opacity="0.25"/>
+  <text x="44" y="576" fill="#f7f4ef" font-family="Georgia, serif" font-size="23" font-weight="600">Amalfi Pure Linen Mandarin Shirt</text>
+  <text x="44" y="604" fill="#c7bfb3" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.8">100% BELGIAN FLAX LINEN · SMART CASUAL</text>
+  <rect x="380" y="562" width="126" height="32" rx="16" fill="#b89652" fill-opacity="0.16" stroke="#b89652" stroke-opacity="0.5"/>
+  <text x="443" y="583" text-anchor="middle" fill="#b89652" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">SUMMER EDIT</text>
+</svg>

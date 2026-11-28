@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 660" width="550" height="660">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#151921"/>
+      <stop offset="100%" stop-color="#202835"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fbdcb1"/>
+      <stop offset="55%" stop-color="#c8a97e"/>
+      <stop offset="100%" stop-color="#907146"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#f4e2b8" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#f4e2b8" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="550" height="660" fill="url(#bg)"/>
+  <circle cx="275" cy="285" r="240" fill="url(#glow)"/>
+  <rect x="22" y="22" width="506" height="616" rx="18" fill="none" stroke="#f4e2b8" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="44" y="58" fill="#f4e2b8" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5">MAISON VÉRA</text>
+  <text x="506" y="58" text-anchor="end" fill="#e8e2d8" opacity="0.65" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.5">STUDIO LOOKBOOK</text>
+  <g>
+        <path d="M225 95 Q275 130 325 95 L355 150 L330 220 L395 455 Q275 475 155 455 L220 220 L195 150 Z" fill="url(#g1)" stroke="#9a7b50" stroke-width="2.5"/>
+        <path d="M218 220 L332 220" stroke="#f4e2b8" stroke-width="5"/>
+        <path d="M240 220 L210 458 M275 220 L275 462 M310 220 L340 458" stroke="#9a7b50" stroke-width="1.2" opacity="0.35"/></g>
+  <line x1="44" y1="538" x2="506" y2="538" stroke="#f4e2b8" stroke-opacity="0.25"/>
+  <text x="44" y="576" fill="#f7f4ef" font-family="Georgia, serif" font-size="23" font-weight="600">Champagne Silk Draped Wrap Dress</text>
+  <text x="44" y="604" fill="#c7bfb3" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.8">100% 22-MOMME MULBERRY SILK · EVENING EDITORIAL</text>
+  <rect x="380" y="562" width="126" height="32" rx="16" fill="#f4e2b8" fill-opacity="0.16" stroke="#f4e2b8" stroke-opacity="0.5"/>
+  <text x="443" y="583" text-anchor="middle" fill="#f4e2b8" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">NEW ARRIVAL</text>
+</svg>

@@ -1,0 +1,14 @@
+{
+  "name": "maison-vera-fashion",
+  "version": "1.0.0",
+  "description": "Maison Véra — Luxury Fashion E-Commerce Platform with PayConfirm UPI & Unified Gateway Integration",
+  "main": "server.js",
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server.js",
+    "test": "node --disable-warning=ExperimentalWarning tests/e2e.test.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  },
+  "private": true
+}

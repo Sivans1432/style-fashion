@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 660" width="550" height="660">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1b1715"/>
+      <stop offset="100%" stop-color="#2b231e"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#bd8d6f"/>
+      <stop offset="55%" stop-color="#8a5a3c"/>
+      <stop offset="100%" stop-color="#522204"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#e4c27a" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#e4c27a" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="550" height="660" fill="url(#bg)"/>
+  <circle cx="275" cy="285" r="240" fill="url(#glow)"/>
+  <rect x="22" y="22" width="506" height="616" rx="18" fill="none" stroke="#e4c27a" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="44" y="58" fill="#e4c27a" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5">MAISON VÉRA</text>
+  <text x="506" y="58" text-anchor="end" fill="#e8e2d8" opacity="0.65" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.5">STUDIO LOOKBOOK</text>
+  <g>
+        <path d="M215 190 C215 110 335 110 335 190" fill="none" stroke="#5c2c0e" stroke-width="12" stroke-linecap="round"/>
+        <path d="M155 190 L395 190 L415 425 L135 425 Z" rx="18" fill="url(#g1)" stroke="#5c2c0e" stroke-width="2.5"/>
+        <path d="M155 190 L275 280 L395 190" fill="#b38365" fill-opacity="0.35" stroke="#5c2c0e" stroke-width="2"/>
+        <rect x="255" y="268" width="40" height="28" rx="6" fill="#e4c27a" stroke="#5c2c0e" stroke-width="1.5"/></g>
+  <line x1="44" y1="538" x2="506" y2="538" stroke="#e4c27a" stroke-opacity="0.25"/>
+  <text x="44" y="576" fill="#f7f4ef" font-family="Georgia, serif" font-size="23" font-weight="600">Palazzo Structured Leather Ateli</text>
+  <text x="44" y="604" fill="#c7bfb3" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.8">PEBBLED FULL-GRAIN TUSCAN LEATHER · LUXURY CARRYALL</text>
+  <rect x="380" y="562" width="126" height="32" rx="16" fill="#e4c27a" fill-opacity="0.16" stroke="#e4c27a" stroke-opacity="0.5"/>
+  <text x="443" y="583" text-anchor="middle" fill="#e4c27a" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">NEW ARRIVAL</text>
+</svg>

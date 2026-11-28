@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 660" width="550" height="660">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17161a"/>
+      <stop offset="100%" stop-color="#26232a"/>
+    </linearGradient>
+    <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#a1755e"/>
+      <stop offset="55%" stop-color="#6e422b"/>
+      <stop offset="100%" stop-color="#360a00"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#dfb46f" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#dfb46f" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="550" height="660" fill="url(#bg)"/>
+  <circle cx="275" cy="285" r="240" fill="url(#glow)"/>
+  <rect x="22" y="22" width="506" height="616" rx="18" fill="none" stroke="#dfb46f" stroke-opacity="0.22" stroke-width="1.2"/>
+  <text x="44" y="58" fill="#dfb46f" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="3.5">MAISON VÉRA</text>
+  <text x="506" y="58" text-anchor="end" fill="#e8e2d8" opacity="0.65" font-family="system-ui, sans-serif" font-size="11" letter-spacing="2.5">STUDIO LOOKBOOK</text>
+  <g>
+        <path d="M125 320 L175 215 L235 230 Q275 275 340 295 Q420 310 425 355 L425 385 L125 385 Z" fill="url(#g1)" stroke="#401400" stroke-width="2.5"/>
+        <path d="M120 380 L430 380 L430 405 L120 405 Z" fill="#401400"/>
+        <path d="M120 405 L210 405 L210 422 L120 422 Z" fill="#dfb46f"/>
+        <path d="M235 245 L265 262 M248 258 L278 275 M262 271 L292 288" stroke="#dfb46f" stroke-width="3" stroke-linecap="round"/></g>
+  <line x1="44" y1="538" x2="506" y2="538" stroke="#dfb46f" stroke-opacity="0.25"/>
+  <text x="44" y="576" fill="#f7f4ef" font-family="Georgia, serif" font-size="23" font-weight="600">Firenze Hand-Burnished Penny Loa</text>
+  <text x="44" y="604" fill="#c7bfb3" font-family="system-ui, sans-serif" font-size="13" letter-spacing="1.8">FULL-GRAIN ITALIAN CALFSKIN LEATHER · HERITAGE FOOTWEAR</text>
+  <rect x="380" y="562" width="126" height="32" rx="16" fill="#dfb46f" fill-opacity="0.16" stroke="#dfb46f" stroke-opacity="0.5"/>
+  <text x="443" y="583" text-anchor="middle" fill="#dfb46f" font-family="system-ui, sans-serif" font-size="11" font-weight="700" letter-spacing="1.5">BEST SELLER</text>
+</svg>
